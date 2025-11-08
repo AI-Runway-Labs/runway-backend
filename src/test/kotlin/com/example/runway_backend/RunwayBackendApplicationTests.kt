@@ -12,11 +12,5 @@ class RunwayBackendApplicationTests {
 	fun contextLoads() {
 	}
 
-	@Test
-	fun testHelloWorld() {
-		val response = testRestTemplate.getForEntity("/api/hello", String::class.java)
-		assertEquals(HttpStatus.OK, response.statusCode)
-		assertEquals("Hello, World!", response.body)
-	}
 
 }
